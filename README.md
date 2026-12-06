@@ -1,18 +1,10 @@
-# Introducción a la computación 🐱‍💻
-(Página como ex-estudiante de la FIA de la UNI)
-"Hasta que no comiences a creer en ti mismo, no vas a tener una vida". - Rocky Balboa
-<br></br>
-Estudiante: Tom Jordan Pérez López - 20240376J
-#### Ciclo: 2024 - 1 🤺
-<br></br>
+# TomJordan1.github.io
 
-<br></br>
-# UNIVERSIDAD NACIONAL DE INGENIERÍA
-https://www.uni.edu.pe/
+Portafolio personal de **Tom Jordan Pérez López** — *Full-Stack Developer & AI Builder* (en construcción).
 
-- ##### [Facultad de Ingeniería Ambiental](https://fia.uni.edu.pe/ "Facultad de Ingeniería Ambiental")
-- ##### [Escuela profesional de Higiene y Seguridad Industrial](https://acreditacion.uni.edu.pe/es/hygiene/ "Escuela profesional de Higiene y Seguridad Industrial") 
+🌐 **Sitio:** [https://tomjordan1.github.io](https://tomjordan1.github.io)
 
-  <a href="https://fia.uni.edu.pe/" target="_blank">
-    <img src="https://acreditacion.uni.edu.pe/wp-content/uploads/2024/01/FIA-1-scaled.jpeg"></img>
-  </a>
+## Estructura de ramas
+
+- `main`: Portafolio personal (bilingüe ES/EN, modo claro/oscuro, en construcción).
+- `cachimbo`: Archivo del sitio anterior (*El camino del cachimbo* — FIA UNI 2024-1).

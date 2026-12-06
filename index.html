@@ -1,114 +1,321 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es" data-theme="light">
 <head>
-  <script>
-    MathJax = {
-      tex: {
-        inlineMath: [['$', '$'], ['\\(', '\\)']]
-      }
-    };
-  </script>
-  <script id="MathJax-script" async
-      src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js">
-  </script>
-  <link rel="icon" type="image/x-icon" href="Cachi.ico">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>El camino del cachimbo</title>
-  <link href="index.css" rel="stylesheet"> </link>
+  <title>Tom Jordan Pérez López — Full-Stack Developer &amp; AI Builder</title>
+  <meta name="description" content="Portafolio de Tom Jordan Pérez López — Full-Stack Developer & AI Builder. Proyectos web, automatización con IA y software de sistemas. (Sitio en construcción)">
+  <meta property="og:title" content="Tom Jordan Pérez López — Full-Stack Developer & AI Builder">
+  <meta property="og:description" content="Portafolio personal en construcción: desarrollo full-stack, inteligencia artificial aplicada y software de sistemas.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://tomjordan1.github.io/">
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
 </head>
-<body style="background-color:black">
-  <h1 style="color:white">
-    <strong> <a id="Titulo" href="index.html"> EL CAMINO DEL CACHIMBO </a> 
-    </strong>
-    <a href="https://acortar.link/1RztrP">
-      <img src="Cachi.ico">
-      </img>
-    </a>
-  </h1>
-  <h5 style="color:white">
-      No presiones la gorra del cachimbo UNI, por favor.
-  </h5>
-    <hr></hr>
-  <h2 id="inicio" align="center" style="color:white">
-    Esfuérzate y sé fuerte. No temas ni desmayes. <br>- Josué 1:9</br>
-  </h2>
-   <img src="Img1.jpg" style="max-width:100%;height:auto;"></img>
-    <hr></hr> 
-    <div id="para1">
-      <br></br>
-        <p align="center">
-          <strong>
-            Ingresar nos fue complicado, mucho dejamos atrás. ¡Pero luchar y lograr nuestras metas nos llenará de alegría!
-            ¡No nos dejemos caer!
-          </strong>
-        </p>
-      <br></br>
+<body>
+  <a class="skip-link" href="#main-content" data-i18n="skip">Saltar al contenido principal</a>
+
+  <!-- Top Construction Banner -->
+  <div class="construction-banner" role="status" aria-live="polite">
+    <div class="container construction-inner">
+      <span class="status-dot" aria-hidden="true"></span>
+      <p data-i18n="banner_text">
+        Sitio en construcción — Migrado desde el archivo anterior; añadiendo casos de estudio y demos progresivamente.
+      </p>
+      <a class="banner-archive-link" href="https://github.com/TomJordan1/TomJordan1.github.io/tree/cachimbo" target="_blank" rel="noopener noreferrer" data-i18n="banner_archive">
+        Ver rama anterior ↗
+      </a>
     </div>
-  <hr></hr> 
-    <br></br>
-  <hr></hr> 
-    <div align="center" style="background-color:white">
-        <script>
-            function Prueba1() {
-              window.alert("¡Excelente, cachimbo! ¡Vamos con fuerza!")
-            };
-            function Prueba2() {
-              window.alert("Empezamos mal.")
-            }
-          </script>
-      <h4 align="center" style="color:black"; font-family:verdana">
-        <br>
-        ¿Darás todo de ti?
-        <br>
-      </h4>
-      <input onclick="document.getElementById('Dibujito').src='1.png'; Prueba1()" type="button" id="prueba1" value="Sí">
-      <input onclick="document.getElementById('Dibujito').src='2.png'; Prueba2()" type="button" id="prueba2" value="No">
-    <img id="Dibujito" src="3.png" style="max-width:100%;height:auto;"></img>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Tom Jordan — Inicio">
+        <span class="brand-mark" aria-hidden="true">TJ</span>
+        <span class="brand-name">Tom Jordan</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Navegación principal">
+        <a href="#projects" data-i18n="nav_projects">Proyectos</a>
+        <a href="#about" data-i18n="nav_about">Sobre mí</a>
+        <a href="#contact" data-i18n="nav_contact">Contacto</a>
+      </nav>
+
+      <div class="header-controls">
+        <div class="lang-switch" role="group" aria-label="Selector de idioma">
+          <button type="button" class="lang-btn is-active" data-lang="es" aria-pressed="true">ES</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+
+        <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Cambiar tema claro/oscuro" title="Cambiar tema">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+      </div>
     </div>
-        <br>
-      <hr></hr> 
-    <div>    
-      <br>
-      <br>
-      <br>
-        <div id="Mate1" align="center" style="background-color:white; border: 5px solid red">
-          <p style="font-size: 20px"> $ \lim_{MiNota \to 0}(Primera Práctica Calificada)=Pal Otro Ciclo Será $ </p>
-            <script src="index.js"></script>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero -->
+    <section id="top" class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="eyebrow-row">
+            <span class="pill pill-wip" data-i18n="hero_wip">Portafolio en construcción · v0.1</span>
+            <span class="eyebrow-location" data-i18n="hero_location">Lima, Perú · UNI</span>
+          </div>
+
+          <h1 class="hero-title">
+            Tom Jordan Pérez López
+            <span class="hero-role" data-i18n="hero_role">Full-Stack Developer &amp; AI Builder</span>
+          </h1>
+
+          <p class="hero-lead" data-i18n="hero_lead">
+            Construyo aplicaciones web, automatizaciones con inteligencia artificial y herramientas de escritorio rápidas y útiles. Actualmente estoy renovando este espacio para documentar mis proyectos y experimentos.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary" data-i18n="cta_projects">Explorar proyectos</a>
+            <a href="https://github.com/TomJordan1" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+              GitHub ↗
+            </a>
+            <a href="#contact" class="btn btn-ghost" data-i18n="cta_contact">Contacto</a>
+          </div>
+        </div>
+
+        <aside class="hero-aside" aria-label="Estado actual">
+          <div class="status-card">
+            <div class="status-card-header">
+              <span class="mono-label" data-i18n="card_status_label">ESTADO ACTUAL</span>
+              <span class="mono-tag">2026</span>
+            </div>
+            <ul class="status-list">
+              <li>
+                <span class="status-key" data-i18n="status_focus_k">Enfoque</span>
+                <span class="status-val" data-i18n="status_focus_v">Full-Stack Web &amp; IA Aplicada</span>
+              </li>
+              <li>
+                <span class="status-key" data-i18n="status_site_k">Portafolio</span>
+                <span class="status-val" data-i18n="status_site_v">En construcción activa</span>
+              </li>
+              <li>
+                <span class="status-key" data-i18n="status_uni_k">Estudios</span>
+                <span class="status-val">Universidad Nacional de Ingeniería</span>
+              </li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section section-bordered">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="mono-label" data-i18n="projects_kicker">01 / TRABAJO SELECCIONADO</span>
+            <h2 class="section-title" data-i18n="projects_title">Proyectos</h2>
+          </div>
+          <p class="section-subtitle" data-i18n="projects_subtitle">
+            Una selección inicial de herramientas, bots y sistemas reales en los que he trabajado. Más detalles en camino.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1: Yata -->
+          <article class="project-card">
+            <div class="project-top">
+              <span class="project-category" data-i18n="p1_cat">IA Local &amp; Desktop</span>
+              <span class="project-badge" data-i18n="p1_badge">App Portable</span>
+            </div>
+            <h3 class="project-title">Yata</h3>
+            <p class="project-desc" data-i18n="p1_desc">
+              Aplicación de escritorio minimalista para Windows que limpia grabaciones de voz eliminando silencios y tomas falsas automáticamente usando Whisper en local.
+            </p>
+            <ul class="tech-list" aria-label="Tecnologías">
+              <li>Python</li>
+              <li>Qt</li>
+              <li>faster-whisper</li>
+              <li>FFmpeg</li>
+            </ul>
+          </article>
+
+          <!-- Project 2: Chatbot de Tesorería -->
+          <article class="project-card">
+            <div class="project-top">
+              <span class="project-category" data-i18n="p2_cat">Automatización &amp; VLM</span>
+              <a class="project-link" href="https://github.com/TomJordan1/tesoreria-chatbot" target="_blank" rel="noopener noreferrer">
+                GitHub ↗
+              </a>
+            </div>
+            <h3 class="project-title" data-i18n="p2_title">Chatbot de Tesorería</h3>
+            <p class="project-desc" data-i18n="p2_desc">
+              Bot de Telegram que procesa fotos de recibos con modelos visuales (Groq / DeepSeek), registra movimientos en Excel vía Microsoft Graph y genera comprobantes PDF locales.
+            </p>
+            <ul class="tech-list" aria-label="Tecnologías">
+              <li>Python</li>
+              <li>FastAPI</li>
+              <li>Groq / DeepSeek</li>
+              <li>MS Graph API</li>
+            </ul>
+          </article>
+
+          <!-- Project 3: BlackHoleWallpaper -->
+          <article class="project-card">
+            <div class="project-top">
+              <span class="project-category" data-i18n="p3_cat">Sistemas &amp; Gráficos</span>
+              <a class="project-link" href="https://github.com/TomJordan1/blackhole-wallpaper" target="_blank" rel="noopener noreferrer">
+                GitHub ↗
+              </a>
+            </div>
+            <h3 class="project-title">BlackHoleWallpaper</h3>
+            <p class="project-desc" data-i18n="p3_desc">
+              Fondo animado nativo para Windows 10/11 en C y Direct3D 11 + HLSL que renderiza un agujero negro en ASCII monocromático a 12 FPS con consumo mínimo (~3.87 MB RAM).
+            </p>
+            <ul class="tech-list" aria-label="Tecnologías">
+              <li>C23</li>
+              <li>Direct3D 11</li>
+              <li>HLSL</li>
+              <li>Win32</li>
+            </ul>
+          </article>
+
+          <!-- Project 4: web-FIIS -->
+          <article class="project-card">
+            <div class="project-top">
+              <span class="project-category" data-i18n="p4_cat">Full-Stack &amp; Arquitectura</span>
+              <a class="project-link" href="https://github.com/AINAD-Proyectos/web-FIIS" target="_blank" rel="noopener noreferrer">
+                GitHub ↗
+              </a>
+            </div>
+            <h3 class="project-title">web-FIIS (AINAD)</h3>
+            <p class="project-desc" data-i18n="p4_desc">
+              Plataforma web colaborativa para la FIIS-UNI diseñada bajo una arquitectura de monolito modular, reglas de negocio documentadas y decisiones arquitectónicas (ADRs).
+            </p>
+            <ul class="tech-list" aria-label="Tecnologías">
+              <li>Web</li>
+              <li>Modular Monolith</li>
+              <li>ADRs</li>
+            </ul>
+          </article>
+
+          <!-- Project 5: mvp-rurAI -->
+          <article class="project-card">
+            <div class="project-top">
+              <span class="project-category" data-i18n="p5_cat">Frontend &amp; Prototipo</span>
+              <a class="project-link" href="https://github.com/TomJordan1/mvp-rurAI" target="_blank" rel="noopener noreferrer">
+                GitHub ↗
+              </a>
+            </div>
+            <h3 class="project-title">mvp-rurAI</h3>
+            <p class="project-desc" data-i18n="p5_desc">
+              Prototipo de aplicación web moderna construida con React y Vite orientada a validar flujos rápidos de producto.
+            </p>
+            <ul class="tech-list" aria-label="Tecnologías">
+              <li>React</li>
+              <li>Vite</li>
+              <li>JavaScript</li>
+            </ul>
+          </article>
+
+          <!-- Placeholder WIP Card -->
+          <article class="project-card project-card-wip">
+            <div class="project-top">
+              <span class="project-category" data-i18n="p6_cat">Próximamente</span>
+              <span class="project-badge" data-i18n="p6_badge">En progreso</span>
+            </div>
+            <h3 class="project-title" data-i18n="p6_title">Hackathones &amp; Casos de Estudio</h3>
+            <p class="project-desc" data-i18n="p6_desc">
+              Estoy recopilando demos interactivos, capturas y aprendizajes de hackathones y nuevos proyectos web para publicarlos aquí pronto.
+            </p>
+            <ul class="tech-list" aria-label="Estado">
+              <li data-i18n="p6_tag1">En construcción</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section section-bordered">
+      <div class="container about-grid">
+        <div>
+          <span class="mono-label" data-i18n="about_kicker">02 / PERFIL</span>
+          <h2 class="section-title" data-i18n="about_title">Sobre mí</h2>
+          <div class="about-copy">
+            <p data-i18n="about_p1">
+              Soy Tom Jordan Pérez López, estudiante en la Universidad Nacional de Ingeniería (UNI) en Lima, Perú. Me interesa el punto donde el desarrollo web full-stack se encuentra con la inteligencia artificial aplicada y el software eficiente.
+            </p>
+            <p data-i18n="about_p2">
+              Disfruto pasar de una idea o problema cotidiano a una herramienta funcional —ya sea un bot conectado a APIs empresariales, una app local con modelos de voz o un renderizado nativo en C y shaders.
+            </p>
+          </div>
+        </div>
+
+        <div class="stack-panel">
+          <h3 class="stack-heading" data-i18n="stack_title">Stack &amp; Herramientas</h3>
+          <div class="stack-groups">
+            <div class="stack-group">
+              <span class="mono-label" data-i18n="stack_web">Web &amp; Frontend</span>
+              <p>React, TypeScript, JavaScript, HTML5, CSS3, Vite</p>
+            </div>
+            <div class="stack-group">
+              <span class="mono-label" data-i18n="stack_ai">Backend &amp; IA</span>
+              <p>Python, FastAPI, Groq / DeepSeek VLMs, Whisper, MS Graph API</p>
+            </div>
+            <div class="stack-group">
+              <span class="mono-label" data-i18n="stack_sys">Sistemas &amp; Flujo</span>
+              <p>C, Direct3D 11 / HLSL, Qt, Git, Linux &amp; Windows</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section section-bordered">
+      <div class="container contact-box">
+        <div>
+          <span class="mono-label" data-i18n="contact_kicker">03 / CONTACTO</span>
+          <h2 class="section-title" data-i18n="contact_title">¿Conversamos?</h2>
+          <p class="contact-desc" data-i18n="contact_desc">
+            Abierto a colaborar en proyectos, hackathones y oportunidades en desarrollo full-stack o inteligencia artificial.
+          </p>
+        </div>
+
+        <div class="contact-actions">
+          <div class="email-row">
+            <a href="mailto:tom.perez.l@uni.pe" class="btn btn-primary">tom.perez.l@uni.pe</a>
+            <button type="button" class="btn btn-secondary" id="copy-email" data-email="tom.perez.l@uni.pe" data-i18n="copy_email">
+              Copiar correo
+            </button>
+          </div>
+          <div class="social-links">
+            <a href="https://github.com/TomJordan1" target="_blank" rel="noopener noreferrer">GitHub (@TomJordan1) ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p data-i18n="footer_copy">© 2026 Tom Jordan Pérez López · Sitio en construcción</p>
+      <a href="https://github.com/TomJordan1/TomJordan1.github.io/tree/cachimbo" target="_blank" rel="noopener noreferrer" data-i18n="footer_archive">
+        Archivo anterior (rama cachimbo) ↗
+      </a>
     </div>
-      <br>
-      <br>
-      <center>
-        <iframe width="560" height="315" src="https://www.youtube.com/embed/d0qOMfPFWFA?si=auSxxVr1QiVOgxjQ&amp;controls=0&amp;start=1446" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-      <p style="color: white;"> ¡Visiten su canal! Estoy seguro de que les gustará.</p>
-      </center>
-      <br>
-      <br>
-    <div class="cajita">
-          <h4> Para ayudarte a no caer, te ofrecemos los siguientes links.</h4>
-          <h6> <i>A excepción del último, solo contiene curiosidades.</i></h6>
-          <table style="width:100%">
-            <tr>
-              <th><a class="cajita" href="https://drive.google.com/drive/folders/10j8IK-Qr1NG1o-gD4uC-z_zIOiA7f1db?usp=drive_link">
-                Planchas FIA</a>
-              </th>
-              <th><a class="cajita" href="https://drive.google.com/drive/folders/1tLKqEhGo8xyEMZZaewBwlqdthv5Md5vj?usp=drive_link">
-                Libros</a> 
-              </th>
-              <th><a class="cajita" href="curiosity.html">
-                Cajón de sastre</a>
-              </th>
-            </tr>
-          </table>
-    </div>
-      <br>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
-<footer>
-    <hr></hr>
-    <p style="color:white">Sin derechos reservados - Un alumno de la UNI (Pérez López)</p>
-</footer>
 </html>
-<!--Estar en la universidad es una cosa de locos.-->
