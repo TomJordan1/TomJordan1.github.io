@@ -1,6 +1,6 @@
 # TomJordan1.github.io
 
-Portafolio personal de **Tom Jordan Pérez López** — *Full-Stack Developer & AI Builder* (en construcción).
+Portafolio (en construcción pipipi).
 
 🌐 **Sitio:** [https://tomjordan1.github.io](https://tomjordan1.github.io)
 
