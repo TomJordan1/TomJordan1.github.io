@@ -73,6 +73,26 @@ a:hover { text-decoration-color: currentColor; }
 
 .intro { margin-bottom: 3rem; }
 
+.intro-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.25rem;
+  margin-bottom: 1rem;
+}
+
+.mascot {
+  width: 96px;
+  height: auto;
+  flex-shrink: 0;
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
+
+[data-theme="dark"] .mascot {
+  filter: drop-shadow(0 0 1px rgba(255, 255, 255, 0.25));
+}
+
 h1 {
   margin: 0;
   font-size: 1.75rem;
@@ -81,7 +101,7 @@ h1 {
 }
 
 .role {
-  margin: 0.25rem 0 1rem;
+  margin: 0.25rem 0 0;
   color: var(--muted);
 }
 
